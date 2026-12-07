@@ -9,6 +9,6 @@ We inventory the cryptography a codebase and its infrastructure actually use, re
 
 | | |
 |---|---|
-| **Reference audit** | [bank-of-anthos-cbom](https://github.com/Aldgate-Cipher/bank-of-anthos-cbom): an unredacted CycloneDX 1.6 CBOM of Google Cloud's open-source `bank-of-anthos` (57 production findings, 0 schema errors) |
+| **Reference audit** | [bank-of-anthos-cbom](https://github.com/Aldgate-Cipher/bank-of-anthos-cbom): an unredacted CycloneDX 1.6 CBOM of Google Cloud's open-source `bank-of-anthos`, with its Blast-Radius Report and Remediation Strategy (110 production findings, 21 cryptographic assets, 0 schema errors) |
 | **Web** | [aldgatecipher.co.uk](https://aldgatecipher.co.uk) · [Sample Audit](https://aldgatecipher.co.uk/sample-audit/) · [Advisory Partners](https://aldgatecipher.co.uk/partners/) |
 | **Contact** | [hello@aldgatecipher.co.uk](mailto:hello@aldgatecipher.co.uk) |
